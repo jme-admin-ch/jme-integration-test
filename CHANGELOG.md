@@ -9,6 +9,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Dependencies
 - **ch.admin.bit.jeap:jeap-internal-spring-boot-parent**: 12.0.1 → 13.0.0 (major)
+- **io.rest-assured:json-path-gpath**: added, `BootServiceIntegrationTestBase` evaluates JSON paths and REST Assured 7 no longer brings a JSON path engine with `rest-assured`
 
 ## [9.0.1] - 2026-12-02
 
